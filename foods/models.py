@@ -39,7 +39,9 @@ class Food(TimeStampedModel):
         on_delete=models.CASCADE,
     )
 
-    is_vegan = models.BooleanField(verbose_name="Вегетарианское меню", default=False)
+    is_vegan = models.BooleanField(
+        verbose_name="Вегетарианское меню", default=False
+    )
     is_special = models.BooleanField(
         verbose_name="Специальное предложение", default=False
     )
@@ -49,18 +51,31 @@ class Food(TimeStampedModel):
         verbose_name="Код в приложении", unique=True, null=True, blank=True
     )
 
-    name_ru = models.CharField(verbose_name="Название на русском", max_length=255)
+    name_ru = models.CharField(
+        verbose_name="Название на русском", max_length=255
+    )
     description_ru = models.CharField(
-        verbose_name="Описание на русском", max_length=255, blank=True, null=True
+        verbose_name="Описание на русском",
+        max_length=255,
+        blank=True,
+        null=True,
     )
     description_en = models.CharField(
-        verbose_name="Описание на английском", max_length=255, blank=True, null=True
+        verbose_name="Описание на английском",
+        max_length=255,
+        blank=True,
+        null=True,
     )
     description_ch = models.CharField(
-        verbose_name="Описание на китайском", max_length=255, blank=True, null=True
+        verbose_name="Описание на китайском",
+        max_length=255,
+        blank=True,
+        null=True,
     )
 
-    cost = models.DecimalField(verbose_name="Цена", max_digits=10, decimal_places=2)
+    cost = models.DecimalField(
+        verbose_name="Цена", max_digits=10, decimal_places=2
+    )
 
     is_publish = models.BooleanField(verbose_name="Опубликовано", default=True)
 

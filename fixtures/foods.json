@@ -1,0 +1,276 @@
+[
+  {
+    "model": "foods.foodcategory",
+    "pk": 1,
+    "fields": {
+      "name_ru": "Напитки",
+      "name_en": null,
+      "name_ch": null,
+      "order_id": 10
+    }
+  },
+  {
+    "model": "foods.foodcategory",
+    "pk": 2,
+    "fields": {
+      "name_ru": "Выпечка",
+      "name_en": null,
+      "name_ch": null,
+      "order_id": 20
+    }
+  },
+  {
+    "model": "foods.foodcategory",
+    "pk": 3,
+    "fields": {
+      "name_ru": "Горячее",
+      "name_en": null,
+      "name_ch": null,
+      "order_id": 30
+    }
+  },
+  {
+    "model": "foods.foodcategory",
+    "pk": 4,
+    "fields": {
+      "name_ru": "Десерты",
+      "name_en": null,
+      "name_ch": null,
+      "order_id": 40
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 1,
+    "fields": {
+      "category": 1,
+      "is_vegan": false,
+      "is_special": false,
+      "code": 1,
+      "internal_code": 100,
+      "name_ru": "Чай",
+      "description_ru": "Чай 100 гр",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "123.00",
+      "is_publish": true,
+      "additional": [2]
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 2,
+    "fields": {
+      "category": 1,
+      "is_vegan": false,
+      "is_special": false,
+      "code": 2,
+      "internal_code": 200,
+      "name_ru": "Кола",
+      "description_ru": "Кола",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "123.00",
+      "is_publish": true,
+      "additional": []
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 3,
+    "fields": {
+      "category": 1,
+      "is_vegan": false,
+      "is_special": false,
+      "code": 3,
+      "internal_code": 300,
+      "name_ru": "Спрайт",
+      "description_ru": "Спрайт",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "123.00",
+      "is_publish": true,
+      "additional": []
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 4,
+    "fields": {
+      "category": 1,
+      "is_vegan": false,
+      "is_special": false,
+      "code": 4,
+      "internal_code": 400,
+      "name_ru": "Байкал",
+      "description_ru": "Байкал",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "123.00",
+      "is_publish": true,
+      "additional": []
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 5,
+    "fields": {
+      "category": 2,
+      "is_vegan": false,
+      "is_special": false,
+      "code": 11,
+      "internal_code": 500,
+      "name_ru": "Круассан",
+      "description_ru": "Сливочный круассан",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "149.00",
+      "is_publish": true,
+      "additional": [1]
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 6,
+    "fields": {
+      "category": 2,
+      "is_vegan": false,
+      "is_special": true,
+      "code": 12,
+      "internal_code": 600,
+      "name_ru": "Слойка с вишней",
+      "description_ru": "Слойка с вишневой начинкой",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "169.00",
+      "is_publish": true,
+      "additional": []
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 7,
+    "fields": {
+      "category": 2,
+      "is_vegan": true,
+      "is_special": false,
+      "code": 13,
+      "internal_code": 700,
+      "name_ru": "Хлеб цельнозерновой",
+      "description_ru": "Свежий цельнозерновой хлеб",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "89.00",
+      "is_publish": true,
+      "additional": []
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 8,
+    "fields": {
+      "category": 3,
+      "is_vegan": false,
+      "is_special": false,
+      "code": 21,
+      "internal_code": 800,
+      "name_ru": "Паста Карбонара",
+      "description_ru": "Паста с беконом и сливочным соусом",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "359.00",
+      "is_publish": true,
+      "additional": [9, 10]
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 9,
+    "fields": {
+      "category": 3,
+      "is_vegan": true,
+      "is_special": false,
+      "code": 22,
+      "internal_code": 900,
+      "name_ru": "Рис с овощами",
+      "description_ru": "Рис, обжаренный с овощами",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "279.00",
+      "is_publish": true,
+      "additional": []
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 10,
+    "fields": {
+      "category": 3,
+      "is_vegan": false,
+      "is_special": true,
+      "code": 23,
+      "internal_code": 1000,
+      "name_ru": "Курица терияки",
+      "description_ru": "Куриное филе в соусе терияки",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "329.00",
+      "is_publish": true,
+      "additional": []
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 11,
+    "fields": {
+      "category": 4,
+      "is_vegan": false,
+      "is_special": false,
+      "code": 31,
+      "internal_code": 1100,
+      "name_ru": "Чизкейк",
+      "description_ru": "Классический чизкейк",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "219.00",
+      "is_publish": true,
+      "additional": [1]
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 12,
+    "fields": {
+      "category": 4,
+      "is_vegan": true,
+      "is_special": false,
+      "code": 32,
+      "internal_code": 1200,
+      "name_ru": "Сорбет манго",
+      "description_ru": "Легкий манговый сорбет",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "189.00",
+      "is_publish": true,
+      "additional": []
+    }
+  },
+  {
+    "model": "foods.food",
+    "pk": 13,
+    "fields": {
+      "category": 4,
+      "is_vegan": false,
+      "is_special": false,
+      "code": 33,
+      "internal_code": 1300,
+      "name_ru": "Тирамису",
+      "description_ru": "Десерт с маскарпоне и кофе",
+      "description_en": null,
+      "description_ch": null,
+      "cost": "239.00",
+      "is_publish": false,
+      "additional": []
+    }
+  }
+]
